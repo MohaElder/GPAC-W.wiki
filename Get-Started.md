@@ -1,0 +1,1 @@
+#Alright this page is gonna teach you how to start this thing quickly
